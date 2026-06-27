@@ -1,0 +1,17 @@
+<!DOCTYPE html><html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title><%= site.hero.name %> | WordPress Developer Portfolio</title>
+<meta name="description" content="Professional WordPress, WooCommerce, MERN and AWS portfolio of <%= site.hero.name %>.">
+<link rel="stylesheet" href="/css/style.css"></head><body>
+<header><nav><a class="brand" href="/"><img src="<%= site.logo %>"> <span><%= site.hero.name %></span></a><div><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a><a class="btn small" href="/admin">Admin</a></div></nav></header>
+<section class="hero"><div class="heroText"><p class="badge">Available for WordPress & Web Projects</p><h1><%= site.hero.name %></h1><h2><%= site.hero.title %></h2><p><%= site.hero.description %></p><div class="actions"><a class="btn" href="#projects">View Projects</a><a class="btn ghost" href="<%= site.hero.cv %>" download>Download CV</a></div></div><div class="photoCard"><img src="<%= site.hero.profileImage %>" alt="candidate photo"></div></section>
+<section class="stats"><% site.stats.forEach(s=>{ %><div><b><%= s.value %></b><span><%= s.label %></span></div><% }) %></section>
+<section id="about" class="section"><h2><%= site.about.heading %></h2><p class="lead"><%= site.about.description %></p></section>
+<section id="skills" class="section"><h2>Core Skills</h2><div class="grid two"><% site.skills.forEach(s=>{ %><div class="skill"><div><b><%= s.name %></b><span><%= s.level %>%</span></div><em style="width:<%= s.level %>%"></em></div><% }) %></div></section>
+<section class="section"><h2>Services</h2><div class="grid"><% site.services.forEach(x=>{ %><article class="card"><img src="<%= x.image %>"><h3><%= x.title %></h3><p><%= x.description %></p></article><% }) %></div></section>
+<section id="projects" class="section"><h2>Featured Projects</h2><div class="grid"><% site.projects.forEach(p=>{ %><article class="card project"><img src="<%= p.image %>"><small><%= p.category %></small><h3><%= p.title %></h3><p><%= p.description %></p><b><%= p.tech %></b><a href="<%= p.link %>">View</a></article><% }) %></div></section>
+<section class="section"><h2>Experience</h2><div class="timeline"><% site.experience.forEach(e=>{ %><div><h3><%= e.role %></h3><span><%= e.duration %></span><p><%= e.description %></p></div><% }) %></div></section>
+<section class="section"><h2>Education & Certifications</h2><div class="grid two"><div class="card"><% site.education.forEach(e=>{ %><h3><%= e.title %></h3><p><%= e.detail %></p><% }) %></div><div class="card"><% site.certifications.forEach(c=>{ %><p>✓ <%= c %></p><% }) %></div></div></section>
+<section id="contact" class="section contact"><h2>Contact Me</h2><p>Email: <a href="mailto:<%= site.hero.email %>"><%= site.hero.email %></a></p><p>Phone: <%= site.hero.phone %> | <%= site.hero.location %></p><p><a href="<%= site.hero.github %>">GitHub</a> • <a href="<%= site.hero.linkedin %>">LinkedIn</a></p></section>
+<footer>© <%= new Date().getFullYear() %> <%= site.hero.name %>. Professional WordPress Portfolio CMS.</footer>
+<script src="/js/script.js"></script></body></html>

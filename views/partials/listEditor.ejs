@@ -1,0 +1,6 @@
+<section class="panel"><h2><%= title %></h2>
+<h3>Add New</h3><form method="post" action="/admin/add/<%= section %>" enctype="multipart/form-data" class="formGrid">
+<% fields.forEach(f=>{ %><input name="<%= f %>" placeholder="<%= f %>"><% }) %><% if(image){ %><input type="file" name="image"><% } %><button>Add <%= title %></button></form>
+<h3>Update / Remove</h3><% items.forEach((item,i)=>{ %><div class="editItem"><form method="post" action="/admin/update/<%= section %>/<%= i %>" enctype="multipart/form-data" class="formGrid">
+<% fields.forEach(f=>{ %><input name="<%= f %>" value="<%= item[f] || '' %>" placeholder="<%= f %>"><% }) %><% if(image){ %><input type="file" name="image"><small>Current: <%= item.image || 'No image' %></small><% } %><button>Update</button></form><form method="post" action="/admin/delete/<%= section %>/<%= i %>"><button class="danger">Remove</button></form></div><% }) %>
+</section>

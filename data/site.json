@@ -1,0 +1,59 @@
+{
+  "logo": "/images/logo.svg",
+  "hero": {
+    "name": "Hanzala Saqib",
+    "title": "WordPress Developer | PHP & MySQL | Full Stack (MERN) Developer",
+    "description": "I build professional WordPress, WooCommerce, landing pages, portfolio websites and full-stack dashboards with clean UI, fast performance, SEO basics, secure deployment and admin-friendly editing.",
+    "location": "Lahore, Pakistan",
+    "phone": "+92 306 1927824",
+    "email": "hanzala7824@gmail.com",
+    "github": "https://github.com/hanzalasqb",
+    "linkedin": "https://linkedin.com/in/hanzalasaqib",
+    "profileImage": "/uploads/profile.png",
+    "cv": "/uploads/Hanzala_Saqib_CV_WordPress_Developer.docx"
+  },
+  "about": {
+    "heading": "Professional Profile",
+    "description": "WordPress developer with hands-on experience building and customizing websites, themes, WooCommerce stores, payment integrations and responsive landing pages using PHP, MySQL, HTML5, CSS3 and JavaScript. Also experienced with MERN stack development, REST APIs and AWS EC2 deployment."
+  },
+  "stats": [
+    {"label":"WordPress Projects","value":"10+"},
+    {"label":"Live Deployments","value":"5+"},
+    {"label":"Core Skills","value":"20+"},
+    {"label":"Availability","value":"Remote"}
+  ],
+  "skills": [
+    {"name":"WordPress / WooCommerce","level":"95"},
+    {"name":"PHP / MySQL","level":"85"},
+    {"name":"Elementor / Theme Customization","level":"92"},
+    {"name":"HTML / CSS / JavaScript","level":"90"},
+    {"name":"Node.js / Express / REST APIs","level":"82"},
+    {"name":"AWS EC2 / Linux / PM2","level":"78"}
+  ],
+  "services": [
+    {"title":"WordPress Website Development","description":"Business, portfolio, landing page and blog websites with professional UI and responsive layouts.","image":"/images/project-wordpress.svg"},
+    {"title":"WooCommerce Store Setup","description":"Product pages, checkout flows, cart setup, Stripe/payment configuration and store optimization.","image":"/images/project-ecommerce.svg"},
+    {"title":"Admin Dashboard & CMS","description":"Editable portfolio and content management systems using Node.js, Express and JSON/MongoDB.","image":"/images/project-dashboard.svg"},
+    {"title":"AWS Deployment","description":"Deploy websites and Node.js apps on EC2 with Nginx, PM2, GitHub and production configuration.","image":"/images/project-cloud.svg"}
+  ],
+  "projects": [
+    {"title":"AA Wear & HH Wear E-Commerce Stores","category":"WordPress / WooCommerce","description":"Complete fashion e-commerce stores with custom theme adjustments, Elementor pages, product setup, cart, checkout, Stripe and mobile optimization.","tech":"WordPress, WooCommerce, Elementor, PHP, Stripe","image":"/images/project-ecommerce.svg","link":"#"},
+    {"title":"Professional Portfolio CMS","category":"Node.js CMS","description":"Dynamic portfolio management platform with admin login, editable sections, image upload, project CRUD and permanent JSON storage.","tech":"Node.js, Express, EJS, JSON, Multer","image":"/images/project-dashboard.svg","link":"#"},
+    {"title":"Smart Home Security & Automation","category":"IoT / Dashboard","description":"ESP32 cloud dashboard for light/fan control, smart door lock, PIR motion detection, temperature and humidity monitoring.","tech":"ESP32, Node.js, Express, AWS EC2","image":"/images/project-iot.svg","link":"#"},
+    {"title":"WordPress Landing Page System","category":"WordPress","description":"Fast responsive landing pages focused on lead generation, SEO fundamentals, forms and conversion-friendly layout.","tech":"WordPress, Elementor, PHP, HTML, CSS","image":"/images/project-wordpress.svg","link":"#"}
+  ],
+  "experience": [
+    {"role":"Freelance WordPress & Web Developer","duration":"2025 – Present","description":"Built, customized and maintained WordPress websites, WooCommerce stores, payment gateways, lead forms, hosting, SSL, backups, deployments, speed and SEO optimization."},
+    {"role":"Full Stack Developer — Project Based","duration":"Project Based","description":"Developed REST APIs using Node.js/Express, authentication systems, MongoDB workflows and deployed applications on AWS EC2 with PM2."},
+    {"role":"Embedded Systems & IoT Developer","duration":"Academic & Personal Projects","description":"Designed ESP32 automation systems with sensors, actuators and real-time web dashboards for remote monitoring and control."}
+  ],
+  "education": [
+    {"title":"BS Embedded Systems Engineering","detail":"4th Semester (Enrolled) — Focus: Microcontrollers, IoT, Electronics"},
+    {"title":"Intermediate (FSc)","detail":"Punjab Group of Colleges, Bahawalnagar"}
+  ],
+  "certifications": ["MERN Stack Development Path", "AWS EC2 Deployment Practice", "Embedded Systems & IoT Training", "AI-Assisted Software Development"],
+  "testimonials": [
+    {"name":"Client Project","text":"Delivered a clean, fast and professional WordPress website with proper sections, responsive design and smooth communication."},
+    {"name":"Portfolio Client","text":"Managed website setup from design to deployment and provided an editable admin-friendly portfolio structure."}
+  ]
+}

@@ -1,0 +1,21 @@
+<!DOCTYPE html><html><head><title>Portfolio Admin CMS</title><link rel="stylesheet" href="/css/admin.css"><meta name="viewport" content="width=device-width,initial-scale=1"></head><body>
+<aside><h2>Portfolio CMS</h2><a href="/" target="_blank">View Site</a><a href="/admin/logout">Logout</a><p>Login: admin / 1234</p></aside>
+<main><h1>Admin Dashboard</h1><% if(saved){ %><div class="ok"><%= saved %></div><% } %>
+<section class="panel"><h2>Hero, About, Contact Text</h2><form method="post" action="/admin/update-text" class="formGrid">
+<input name="hero.name" value="<%= site.hero.name %>" placeholder="Name"><input name="hero.title" value="<%= site.hero.title %>" placeholder="Title">
+<textarea name="hero.description" placeholder="Hero Description"><%= site.hero.description %></textarea><input name="hero.location" value="<%= site.hero.location %>" placeholder="Location">
+<input name="hero.phone" value="<%= site.hero.phone %>" placeholder="Phone"><input name="hero.email" value="<%= site.hero.email %>" placeholder="Email">
+<input name="hero.github" value="<%= site.hero.github %>" placeholder="Github"><input name="hero.linkedin" value="<%= site.hero.linkedin %>" placeholder="LinkedIn">
+<input name="about.heading" value="<%= site.about.heading %>" placeholder="About heading"><textarea name="about.description" placeholder="About description"><%= site.about.description %></textarea>
+<button>Update Text</button></form></section>
+<section class="panel"><h2>Upload / Replace Images & CV</h2><div class="uploads">
+<% [['logo','Logo'],['hero.profileImage','Candidate Photo'],['hero.cv','CV File']].forEach(t=>{ %><form method="post" action="/admin/upload" enctype="multipart/form-data"><h3><%= t[1] %></h3><input type="hidden" name="target" value="<%= t[0] %>"><input type="file" name="file" required><button>Upload / Replace</button></form><form method="post" action="/admin/delete-file"><input type="hidden" name="target" value="<%= t[0] %>"><button class="danger">Remove from Section</button></form><% }) %>
+</div></section>
+<%- include('partials/listEditor',{title:'Stats',section:'stats',items:site.stats,fields:['label','value'],image:false}) %>
+<%- include('partials/listEditor',{title:'Skills',section:'skills',items:site.skills,fields:['name','level'],image:false}) %>
+<%- include('partials/listEditor',{title:'Services',section:'services',items:site.services,fields:['title','description'],image:true}) %>
+<%- include('partials/listEditor',{title:'Projects',section:'projects',items:site.projects,fields:['title','category','description','tech','link'],image:true}) %>
+<%- include('partials/listEditor',{title:'Experience',section:'experience',items:site.experience,fields:['role','duration','description'],image:false}) %>
+<%- include('partials/listEditor',{title:'Education',section:'education',items:site.education,fields:['title','detail'],image:false}) %>
+<section class="panel"><h2>Certifications</h2><form method="post" action="/admin/add/certifications"><input name="0" placeholder="Certification text"><button>Add</button></form><% site.certifications.forEach((c,i)=>{ %><form method="post" action="/admin/update/certifications/<%= i %>" class="row"><input name="0" value="<%= c %>"><button>Update</button></form><form method="post" action="/admin/delete/certifications/<%= i %>"><button class="danger">Remove</button></form><% }) %></section>
+</main></body></html>
